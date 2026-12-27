@@ -1,6 +1,6 @@
 # Bootloader nạp dữ liệu vào BRAM qua UART
 
-**Báo cáo Thực tập cơ sở 2:** [Xem báo cáo PDF](Bao_cao_Bootloader_BRAM_UART_DT070139.pdf)
+**Báo cáo Thực tập cơ sở 2:** [Xem báo cáo PDF](https://cdn.jsdelivr.net/gh/taipt2005/TTCS2_UART_BRAM_Bootloader@main/Bao_cao_Bootloader_BRAM_UART_DT070139.pdf)
 
 Đề tài thiết kế bộ điều khiển Bootloader bằng VHDL trên kit Digilent Arty A7-35T. Hệ thống nhận lệnh từ máy tính qua UART, ghi dữ liệu vào BRAM và đọc lại dữ liệu để kiểm tra. Thiết kế được mô phỏng và triển khai trên Vivado 2024.2.
 
@@ -83,7 +83,7 @@ Sau khi nạp bitstream xuống kit Arty A7-35T, chương trình Python giao ti�
   <br><em>Kết quả kiểm tra ghi, đọc và so sánh dữ liệu BRAM qua COM10.</em>
 </p>
 
-Các kết quả phân tích tài nguyên, timing và ILA được trình bày trong [báo cáo PDF](Bao_cao_Bootloader_BRAM_UART_DT070139.pdf) và thư mục [báo cáo kỹ thuật](reports_UART_BRAM_ILA/).
+Các kết quả phân tích tài nguyên, timing và ILA được trình bày trong [báo cáo PDF](https://cdn.jsdelivr.net/gh/taipt2005/TTCS2_UART_BRAM_Bootloader@main/Bao_cao_Bootloader_BRAM_UART_DT070139.pdf) và thư mục [báo cáo kỹ thuật](reports_UART_BRAM_ILA/).
 
 ## Cấu trúc thư mục
 
