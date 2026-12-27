@@ -1,0 +1,11 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../src/bootloader_ctrl.vhd" \
+"../../../../../src/bram_256x8.vhd" \
+"../../../../../src/uart_rx.vhd" \
+"../../../../../src/uart_tx.vhd" \
+"../../../../../src/top.vhd" \
+"../../../../../sim/tb_top.vhd" \
+
+# Do not sort compile order
+nosort

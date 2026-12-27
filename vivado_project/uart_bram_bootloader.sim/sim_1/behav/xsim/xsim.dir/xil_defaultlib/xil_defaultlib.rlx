@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/sim/tb_top.vhd,1796140829,vhdl,,,,tb_top,,,,,,,,
+D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/bootloader_ctrl.vhd,1796140829,vhdl,D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/top.vhd,,,bootloader_ctrl,,,,,,,,
+D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/bram_256x8.vhd,1796140829,vhdl,D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/top.vhd,,,bram_256x8,,,,,,,,
+D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/top.vhd,1796140829,vhdl,D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/sim/tb_top.vhd,,,top,,,,,,,,
+D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/uart_rx.vhd,1796140829,vhdl,D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/top.vhd,,,uart_rx,,,,,,,,
+D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/uart_tx.vhd,1796140829,vhdl,D:/baocao/TTCS2/Project/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/UART_BRAM_Bootloader_ArtyA7_35T_FTDI/src/top.vhd,,,uart_tx,,,,,,,,
